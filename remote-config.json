@@ -1,21 +1,32 @@
 {
   "_comment": "Valores lidos pelo jogo ao abrir (precisa de internet). Mudou aqui e fez merge no main: os celulares pegam na próxima abertura, sem versão nova. Apague uma chave para voltar ao valor do código.",
   "economy": {
-    "coinPickup": 5,
-    "metersPerCoin": 10,
+    "coinPickup": 1,
+    "metersPerCoin": 40,
     "flipTiers": [
       {
         "upTo": 3,
-        "coins": 10
+        "coins": 5
       },
       {
         "upTo": 10,
-        "coins": 3
+        "coins": 2
       }
     ],
-    "finishBonusBase": 50,
+    "finishBonusBase": 25,
     "finishBonusPct": 0.1,
-    "runCap": 300
+    "runCap": 150
+  },
+  "progression": {
+    "levelUpCoinsBase": 30,
+    "levelUpCoinsPerLevel": 6
+  },
+  "career": {
+    "racesPerCup": 5,
+    "coinStarPct": 0.6,
+    "flipStar": 3,
+    "goldStars": 13,
+    "silverStars": 9
   },
   "vehiclePrices": {},
   "ads": {
