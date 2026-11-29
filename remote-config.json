@@ -1,0 +1,41 @@
+{
+  "_comment": "Valores lidos pelo jogo ao abrir (precisa de internet). Mudou aqui e fez merge no main: os celulares pegam na próxima abertura, sem versão nova. Apague uma chave para voltar ao valor do código.",
+  "economy": {
+    "coinPickup": 5,
+    "metersPerCoin": 10,
+    "flipTiers": [
+      {
+        "upTo": 3,
+        "coins": 10
+      },
+      {
+        "upTo": 10,
+        "coins": 3
+      }
+    ],
+    "finishBonusBase": 50,
+    "finishBonusPct": 0.1,
+    "runCap": 300
+  },
+  "vehiclePrices": {},
+  "ads": {
+    "enabled": true,
+    "isTesting": true,
+    "interstitialId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedId": "ca-app-pub-3940256099942544/5224354917",
+    "interstitialEveryDefeats": 3,
+    "graceRuns": 5,
+    "graceMinutes": 10,
+    "minIntervalSec": 120,
+    "maxPerHour": 6,
+    "skipAfterRewardedSec": 180,
+    "rewardedDailyCap": 20,
+    "caps": {
+      "continue": 1,
+      "chest": 3,
+      "boost": 5,
+      "shortfall": 2,
+      "reroll": 1
+    }
+  }
+}
