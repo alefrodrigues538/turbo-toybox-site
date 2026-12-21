@@ -1,7 +1,8 @@
 {
-  "version": "1.1.9",
-  "native": "1.1",
-  "url": "https://alefrodrigues538.github.io/turbo-toybox-site/ota/bundle-1.1.9.zip",
-  "commit": "3da34d5",
-  "published_at": "2026-12-08T01:05:31Z"
+  "version": "1.2.10",
+  "native": "1.2",
+  "checksum": "899c7b2b5b655f0bee99a395ac2ecb50435e4e6aa5f12d1850c78e29c77bb22f",
+  "url": "https://occamy3d.com.br/ota/bundle-1.2.10.zip",
+  "commit": "af1dec5",
+  "published_at": "2026-12-21T17:46:39Z"
 }
