@@ -1,8 +1,8 @@
 {
-  "version": "1.2.10",
+  "version": "1.2.11",
   "native": "1.2",
-  "checksum": "899c7b2b5b655f0bee99a395ac2ecb50435e4e6aa5f12d1850c78e29c77bb22f",
-  "url": "https://occamy3d.com.br/ota/bundle-1.2.10.zip",
-  "commit": "af1dec5",
-  "published_at": "2026-12-21T17:46:39Z"
+  "checksum": "c31b2e11631b4a53cfbf5a1a68cfbff08f24d97b611e88a0e413a945f3a4ea90",
+  "url": "https://occamy3d.com.br/ota/bundle-1.2.11.zip",
+  "commit": "77f39a1",
+  "published_at": "2026-12-22T00:04:21Z"
 }
